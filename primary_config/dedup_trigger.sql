@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS dedup4pg_logs (id SERIAL PRIMARY KEY, logged_at TIMESTAMP);
